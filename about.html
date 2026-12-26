@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>О студии — PULSE</title>
+<meta name="description" content="Pulse — о спортивной студии для подростков: цель, история, оборудование и цифры." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="about.css" />
+</head>
+<body class="page-about">
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo" aria-label="Pulse — на главную">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+      <span class="logo__text">PULSE</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="about.html" class="nav__link is-active">О студии</a>
+      <a href="directions.html" class="nav__link">Направления</a>
+      <a href="schedule.html" class="nav__link">Расписание</a>
+      <a href="reviews.html" class="nav__link">Отзывы</a>
+    </nav>
+
+    <a href="#" class="btn btn--small btn--red header__cta" data-open-form>Записаться</a>
+
+    <!-- Кнопка мобильного меню -->
+    <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ ШАПКА СТРАНИЦЫ ============ -->
+<section class="page-hero" id="hero">
+  <p class="eyebrow"><span class="eyebrow__dot"></span> О студии</p>
+  <h1 class="page-hero__title">Мы — PULSE<span class="text-red">.</span></h1>
+  <p class="page-hero__lead">
+    Спортивная студия, где подростки 14–18 лет находят своё тело, свой ритм и своих людей.
+  </p>
+
+  <a href="index.html" class="back-home">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M19 12H6M11 5l-6 7 6 7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>На главную</span>
+  </a>
+</section>
+
+<!-- ============ ОПИСАНИЕ (LOREM IPSUM) ============ -->
+<section class="about-intro" id="intro">
+  <div class="about-intro__inner">
+    <h2 class="section-title">Кто <span class="text-red">мы</span></h2>
+    <div class="about-intro__text reveal">
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+      <p>
+        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+        fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in
+        culpa qui officia deserunt mollit anim id est laborum. Sed ut perspiciatis unde
+        omnis iste natus error sit voluptatem accusantium doloremque laudantium.
+      </p>
+      <p>
+        Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed
+        quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque
+        porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci
+        velit, sed quia non numquam eius modi tempora incidunt ut labore.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЦЕЛЬ СТУДИИ ============ -->
+<section class="goal" id="goal">
+  <div class="goal__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Наша цель</p>
+    <h2 class="goal__title reveal">
+      Не «прокачать тело».<br />
+      Прокачать <span class="text-red">отношение к себе</span>.
+    </h2>
+    <div class="goal__grid">
+      <div class="goal__card reveal">
+        <span class="goal__num">01</span>
+        <h3 class="goal__card-title">Сила характера</h3>
+        <p class="goal__card-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam,
+          quis nostrud exercitation ullamco laboris.
+        </p>
+      </div>
+      <div class="goal__card reveal">
+        <span class="goal__num">02</span>
+        <h3 class="goal__card-title">Своя команда</h3>
+        <p class="goal__card-text">
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+          fugiat nulla pariatur. Excepteur sint occaecat cupidatat.
+        </p>
+      </div>
+      <div class="goal__card reveal">
+        <span class="goal__num">03</span>
+        <h3 class="goal__card-title">Дисциплина без давления</h3>
+        <p class="goal__card-text">
+          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed
+          quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЦИФРЫ ============ -->
+<section class="stats-band" id="stats">
+  <div class="stats-band__inner">
+    <div class="stat-big reveal">
+      <span class="stat-big__num" data-count="850">0</span>
+      <span class="stat-big__label">учеников с 2019 года</span>
+    </div>
+    <div class="stat-big reveal">
+      <span class="stat-big__num" data-count="6">0</span>
+      <span class="stat-big__label">направлений тренировок</span>
+    </div>
+    <div class="stat-big reveal">
+      <span class="stat-big__num" data-count="12">0</span>
+      <span class="stat-big__label">тренеров в команде</span>
+    </div>
+    <div class="stat-big reveal">
+      <span class="stat-big__num" data-count="97">0</span>
+      <span class="stat-big__label">% рекомендуют друзьям</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КАК МЕНЯЛАСЬ СТУДИЯ ============ -->
+<section class="history" id="history">
+  <div class="history__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Как менялась студия</p>
+    <h2 class="section-title">Путь от зала <span class="text-red">до студии</span></h2>
+
+    <div class="timeline">
+      <div class="timeline__item reveal">
+        <span class="timeline__year">2019</span>
+        <div class="timeline__card">
+          <h3 class="timeline__title">Первый зал</h3>
+          <p class="timeline__text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua.
+          </p>
+        </div>
+      </div>
+      <div class="timeline__item reveal">
+        <span class="timeline__year">2021</span>
+        <div class="timeline__card">
+          <h3 class="timeline__title">Появились направления</h3>
+          <p class="timeline__text">
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat.
+          </p>
+        </div>
+      </div>
+      <div class="timeline__item reveal">
+        <span class="timeline__year">2023</span>
+        <div class="timeline__card">
+          <h3 class="timeline__title">Переезд и новое оборудование</h3>
+          <p class="timeline__text">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
+            eu fugiat nulla pariatur.
+          </p>
+        </div>
+      </div>
+      <div class="timeline__item reveal">
+        <span class="timeline__year">2026</span>
+        <div class="timeline__card">
+          <h3 class="timeline__title">Сегодня — своя команда</h3>
+          <p class="timeline__text">
+            Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+            deserunt mollit anim id est laborum.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ О СТУДИИ: ОБОРУДОВАНИЕ ============ -->
+<section class="facility" id="facility">
+  <div class="facility__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Студия изнутри</p>
+    <h2 class="section-title">Оборудование и <span class="text-red">площадь</span></h2>
+
+    <ul class="facility__facts reveal">
+      <li class="facility__fact">
+        <span class="facility__fact-num">750 м²</span>
+        <span class="facility__fact-label">общая площадь зала</span>
+      </li>
+      <li class="facility__fact">
+        <span class="facility__fact-num">200 м²</span>
+        <span class="facility__fact-label">зона функционального тренинга</span>
+      </li>
+      <li class="facility__fact">
+        <span class="facility__fact-num">до 12</span>
+        <span class="facility__fact-label">человек в группе</span>
+      </li>
+      <li class="facility__fact">
+        <span class="facility__fact-num">10–22</span>
+        <span class="facility__fact-label">часы работы ежедневно</span>
+      </li>
+    </ul>
+
+    <!-- Фильтры по зонам -->
+    <div class="facility__filters reveal" aria-label="Фильтр оборудования">
+      <button type="button" class="filter-btn is-active" data-filter="all">Всё</button>
+      <button type="button" class="filter-btn" data-filter="strength">Силовой зал</button>
+      <button type="button" class="filter-btn" data-filter="functional">Функционалка</button>
+      <button type="button" class="filter-btn" data-filter="boxing">Зал бокса</button>
+    </div>
+
+    <div class="facility__grid" id="facilityGrid">
+      <article class="equip-card reveal" data-zone="strength">
+        <span class="equip-card__zone">Силовой зал</span>
+        <h3 class="equip-card__title">Стойки для приседа и жима</h3>
+        <p class="equip-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+          incididunt ut labore.
+        </p>
+      </article>
+      <article class="equip-card reveal" data-zone="strength">
+        <span class="equip-card__zone">Силовой зал</span>
+        <h3 class="equip-card__title">Свободные веса</h3>
+        <p class="equip-card__text">
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip.
+        </p>
+      </article>
+      <article class="equip-card reveal" data-zone="functional">
+        <span class="equip-card__zone">Функционалка</span>
+        <h3 class="equip-card__title">Гиря, канаты, скакалки</h3>
+        <p class="equip-card__text">
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.
+        </p>
+      </article>
+      <article class="equip-card reveal" data-zone="functional">
+        <span class="equip-card__zone">Функционалка</span>
+        <h3 class="equip-card__title">Петли TRX и тумбы для запрыгивания</h3>
+        <p class="equip-card__text">
+          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+          deserunt.
+        </p>
+      </article>
+      <article class="equip-card reveal" data-zone="boxing">
+        <span class="equip-card__zone">Зал бокса</span>
+        <h3 class="equip-card__title">Боксёрские ринги и мешки</h3>
+        <p class="equip-card__text">
+          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed
+          quia consequuntur.
+        </p>
+      </article>
+      <article class="equip-card reveal" data-zone="boxing">
+        <span class="equip-card__zone">Зал бокса</span>
+        <h3 class="equip-card__title">Лапы, скакалки, перчатки</h3>
+        <p class="equip-card__text">
+          Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur
+          adipisci velit.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contacts">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+        <span class="logo__text">PULSE</span>
+      </a>
+      <p class="footer__tagline">Спортивная студия для тех,<br />кто не умеет стоять на месте.</p>
+    </div>
+
+    <div class="footer__note">
+      <p class="footer__note-title">Как оставить заявку</p>
+      <p class="footer__note-text">
+        После отправки формы заявка попадает к нашему <strong>куратору</strong> —
+        живому человеку, а не роботу. Он свяжется с тобой, ответит на вопросы и
+        поможет выбрать первую тренировку. Никакого спама и автоматических звонков.
+      </p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__note-title">Связаться</p>
+      <a href="tel:+70000000000" class="footer__contact">+7 (000) 000-00-00</a>
+      <a href="mailto:hi@pulse.studio" class="footer__contact">hi@pulse.studio</a>
+      <p class="footer__addr">г. Город, ул. Энергии, 14</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Pulse Studio. Все права защищены.</span>
+    <span class="footer__made">Сделано с пульсом в груди <span class="text-red">♥</span></span>
+  </div>
+</footer>
+
+<!-- Кнопка возврата наверх -->
+<a href="#hero" class="to-top" id="toTop" aria-label="Вернуться наверх">
+  <span class="to-top__label">Наверх</span>
+  <span class="to-top__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 20V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </span>
+</a>
+
+<!-- Тост для ещё не готовых страниц -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  Скоро здесь будет больше. А пока — запишись на первую тренировку!
+</div>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+<script src="about.js"></script>
+</body>
+</html>

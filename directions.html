@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Направления — PULSE</title>
+<meta name="description" content="Pulse — направления тренировок: функционалка, силовой зал, бокс, кикбоксинг, круговые тренировки и растяжка." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="directions.css" />
+</head>
+<body class="page-directions">
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo" aria-label="Pulse — на главную">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+      <span class="logo__text">PULSE</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="about.html" class="nav__link">О студии</a>
+      <a href="directions.html" class="nav__link is-active">Направления</a>
+      <a href="schedule.html" class="nav__link">Расписание</a>
+      <a href="reviews.html" class="nav__link">Отзывы</a>
+    </nav>
+
+    <a href="#" class="btn btn--small btn--red header__cta" data-open-form>Записаться</a>
+
+    <!-- Кнопка мобильного меню -->
+    <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ ШАПКА СТРАНИЦЫ ============ -->
+<section class="page-hero" id="hero">
+  <p class="eyebrow"><span class="eyebrow__dot"></span> Направления</p>
+  <h1 class="page-hero__title">Выбери свой ритм<span class="text-red">.</span></h1>
+  <p class="page-hero__lead">
+    Шесть направлений — от функционалки до бокса. Нажми на карточку, чтобы узнать
+    подробности, тренеров и стоимость.
+  </p>
+
+  <a href="index.html" class="back-home">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M19 12H6M11 5l-6 7 6 7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>На главную</span>
+  </a>
+</section>
+
+<!-- ============ НАПРАВЛЕНИЯ ============ -->
+<section class="directions" id="directions">
+  <div class="directions__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Что у нас есть</p>
+    <h2 class="section-title">Найди <span class="text-red">своё</span></h2>
+
+    <div class="directions__grid" id="directionsGrid">
+      <article class="direction-card reveal" data-direction="functional" tabindex="0" role="button" aria-label="Функциональный тренинг — подробнее">
+        <span class="direction-card__zone">Функционалка</span>
+        <h3 class="direction-card__title">Функциональный тренинг</h3>
+        <p class="direction-card__text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+          incididunt ut labore.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 700 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="direction-card reveal" data-direction="strength" tabindex="0" role="button" aria-label="Силовая подготовка — подробнее">
+        <span class="direction-card__zone">Силовой зал</span>
+        <h3 class="direction-card__title">Силовая подготовка</h3>
+        <p class="direction-card__text">
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 800 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="direction-card reveal" data-direction="boxing" tabindex="0" role="button" aria-label="Бокс — подробнее">
+        <span class="direction-card__zone">Зал бокса</span>
+        <h3 class="direction-card__title">Бокс</h3>
+        <p class="direction-card__text">
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+          fugiat nulla pariatur.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 900 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="direction-card reveal" data-direction="kickboxing" tabindex="0" role="button" aria-label="Кикбоксинг — подробнее">
+        <span class="direction-card__zone">Зал бокса</span>
+        <h3 class="direction-card__title">Кикбоксинг</h3>
+        <p class="direction-card__text">
+          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+          deserunt mollit anim id est laborum.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 900 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="direction-card reveal" data-direction="crossfit" tabindex="0" role="button" aria-label="Круговая тренировка — подробнее">
+        <span class="direction-card__zone">Функционалка</span>
+        <h3 class="direction-card__title">Круговая тренировка</h3>
+        <p class="direction-card__text">
+          Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed
+          quia consequuntur magni dolores.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 750 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="direction-card reveal" data-direction="stretch" tabindex="0" role="button" aria-label="Растяжка и мобильность — подробнее">
+        <span class="direction-card__zone">Восстановление</span>
+        <h3 class="direction-card__title">Растяжка и мобильность</h3>
+        <p class="direction-card__text">
+          Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur,
+          adipisci velit, sed quia non numquam.
+        </p>
+        <div class="direction-card__foot">
+          <span class="direction-card__price">от 650 ₽</span>
+          <span class="direction-card__more" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contacts">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+        <span class="logo__text">PULSE</span>
+      </a>
+      <p class="footer__tagline">Спортивная студия для тех,<br />кто не умеет стоять на месте.</p>
+    </div>
+
+    <div class="footer__note">
+      <p class="footer__note-title">Как оставить заявку</p>
+      <p class="footer__note-text">
+        После отправки формы заявка попадает к нашему <strong>куратору</strong> —
+        живому человеку, а не роботу. Он свяжется с тобой, ответит на вопросы и
+        поможет выбрать первую тренировку. Никакого спама и автоматических звонков.
+      </p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__note-title">Связаться</p>
+      <a href="tel:+70000000000" class="footer__contact">+7 (000) 000-00-00</a>
+      <a href="mailto:hi@pulse.studio" class="footer__contact">hi@pulse.studio</a>
+      <p class="footer__addr">г. Город, ул. Энергии, 14</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Pulse Studio. Все права защищены.</span>
+    <span class="footer__made">Сделано с пульсом в груди <span class="text-red">♥</span></span>
+  </div>
+</footer>
+
+<!-- ============ МОДАЛКА НАПРАВЛЕНИЯ ============ -->
+<div class="modal" id="directionModal" aria-hidden="true">
+  <div class="modal__overlay" data-modal-close></div>
+
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <span class="modal__zone" id="modalZone"></span>
+    <h2 class="modal__title" id="modalTitle"></h2>
+    <div class="modal__desc" id="modalDesc"></div>
+
+    <div class="modal__info">
+      <div class="modal__block">
+        <p class="modal__label">Тренеры</p>
+        <ul class="modal__coaches" id="modalCoaches"></ul>
+      </div>
+      <div class="modal__block">
+        <p class="modal__label">Стоимость</p>
+        <p class="modal__price" id="modalPrice"></p>
+      </div>
+    </div>
+
+    <a href="#" class="btn btn--red btn--lg modal__cta" data-open-form>
+      Записаться
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+</div>
+
+<!-- Кнопка возврата наверх -->
+<a href="#hero" class="to-top" id="toTop" aria-label="Вернуться наверх">
+  <span class="to-top__label">Наверх</span>
+  <span class="to-top__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 20V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </span>
+</a>
+
+<!-- Тост для ещё не готовых страниц -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  Скоро здесь будет больше. А пока — запишись на первую тренировку!
+</div>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+<script src="directions.js"></script>
+</body>
+</html>

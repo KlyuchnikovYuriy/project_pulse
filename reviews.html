@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Отзывы — PULSE</title>
+<meta name="description" content="Pulse — отзывы учеников спортивной студии для подростков 14–18 лет." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="reviews.css" />
+</head>
+<body class="page-reviews">
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo" aria-label="Pulse — на главную">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+      <span class="logo__text">PULSE</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="about.html" class="nav__link">О студии</a>
+      <a href="directions.html" class="nav__link">Направления</a>
+      <a href="schedule.html" class="nav__link">Расписание</a>
+      <a href="reviews.html" class="nav__link is-active">Отзывы</a>
+    </nav>
+
+    <a href="#" class="btn btn--small btn--red header__cta" data-open-form>Записаться</a>
+
+    <!-- Кнопка мобильного меню -->
+    <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ ШАПКА СТРАНИЦЫ ============ -->
+<section class="page-hero" id="hero">
+  <p class="eyebrow"><span class="eyebrow__dot"></span> Отзывы</p>
+  <h1 class="page-hero__title">Что говорят <span class="text-red">наши</span></h1>
+  <p class="page-hero__lead">
+    Три истории от тех, кто уже прошёл первую тренировку и остался в Pulse.
+  </p>
+
+  <a href="index.html" class="back-home">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M19 12H6M11 5l-6 7 6 7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>На главную</span>
+  </a>
+</section>
+
+<!-- ============ ОТЗЫВЫ ============ -->
+<section class="reviews" id="reviews">
+  <div class="reviews__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Голоса учеников</p>
+    <h2 class="section-title">Реальные <span class="text-red">истории</span></h2>
+
+    <div class="reviews__list">
+      <article class="review-card reveal">
+        <div class="review-card__head">
+          <h3 class="review-card__name">Артём, 17 лет</h3>
+          <span class="review-card__tag">Бокс</span>
+        </div>
+        <p class="review-card__text">
+          Я пришёл в Pulse после школы, где всё было скучно и без смысла. Сначала
+          думал, что снова брошу через неделю — но тут попал в группу, где все такие
+          же, как я. Тренер не давит, а объясняет: зачем каждое движение, куда расти
+          дальше. За полгода стал быстрее, спокойнее и наконец понял, что такое
+          дисциплина. Сейчас прихожу на бокс как на единственное место, где могу
+          выгрузить всё лишнее. И главное — здесь никто не считает тебя «слишком
+          молодым», здесь тебя реально слушают.
+        </p>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="review-card__head">
+          <h3 class="review-card__name">Ксения, 15 лет</h3>
+          <span class="review-card__tag">Функционалка</span>
+        </div>
+        <p class="review-card__text">
+          Долго стеснялась идти в зал: думала, что никто не хочет тренироваться рядом
+          со мной. В Pulse оказалось наоборот — первые две недели я просто смотрела,
+          как другие работают, и меня ни разу не торопили. Потом тренер предложила
+          попробовать лёгкий вариант, и я включилась. Сейчас хожу на функционалку
+          три раза в неделю, подтянулась так, что сама не ожидала, и завела друзей,
+          с которыми мы уже бежим старты. Это не просто спорт — это место, где к тебе
+          нормально и по-настоящему.
+        </p>
+      </article>
+
+      <article class="review-card reveal">
+        <div class="review-card__head">
+          <h3 class="review-card__name">Дмитрий, 16 лет</h3>
+          <span class="review-card__tag">Силовой зал</span>
+        </div>
+        <p class="review-card__text">
+          До Pulse я год гонял в обычном зале и каждый раз бросал. Не от лени —
+          просто не видел смысла: толпа, наушники, и никто не скажет, правильно ли
+          ты делаешь присед. Тут иначе. Есть свой чат, где перед тренировкой пишут,
+          кто когда придёт, почти все отвечают «буду». Тренер помнит, что со спиной
+          у меня туго и что колени штангой грузить нельзя, — и подгоняет программу
+          под меня, а не под всех сразу. За год присед вырос почти вдвое, но больше
+          я радуюсь тому, что перестал ходить в зал как в зал. Прихожу, делаю своё,
+          ухожу нормальным. Короче, если вы вот так же сомневаетесь — сходите на
+          бесплатную. Ничего не впаривают, просто тренировка.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contacts">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+        <span class="logo__text">PULSE</span>
+      </a>
+      <p class="footer__tagline">Спортивная студия для тех,<br />кто не умеет стоять на месте.</p>
+    </div>
+
+    <div class="footer__note">
+      <p class="footer__note-title">Как оставить заявку</p>
+      <p class="footer__note-text">
+        После отправки формы заявка попадает к нашему <strong>куратору</strong> —
+        живому человеку, а не роботу. Он свяжется с тобой, ответит на вопросы и
+        поможет выбрать первую тренировку. Никакого спама и автоматических звонков.
+      </p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__note-title">Связаться</p>
+      <a href="tel:+70000000000" class="footer__contact">+7 (000) 000-00-00</a>
+      <a href="mailto:hi@pulse.studio" class="footer__contact">hi@pulse.studio</a>
+      <p class="footer__addr">г. Город, ул. Энергии, 14</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Pulse Studio. Все права защищены.</span>
+    <span class="footer__made">Сделано с пульсом в груди <span class="text-red">♥</span></span>
+  </div>
+</footer>
+
+<!-- Кнопка возврата наверх -->
+<a href="#hero" class="to-top" id="toTop" aria-label="Вернуться наверх">
+  <span class="to-top__label">Наверх</span>
+  <span class="to-top__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 20V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </span>
+</a>
+
+<!-- Тост для ещё не готовых страниц -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  Скоро здесь будет больше. А пока — запишись на первую тренировку!
+</div>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+</body>
+</html>

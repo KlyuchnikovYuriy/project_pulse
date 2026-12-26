@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Расписание — PULSE</title>
+<meta name="description" content="Pulse — расписание тренировок по направлениям: время занятий, длительность и дни недели." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="schedule.css" />
+</head>
+<body class="page-schedule">
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="index.html" class="logo" aria-label="Pulse — на главную">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+      <span class="logo__text">PULSE</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="about.html" class="nav__link">О студии</a>
+      <a href="directions.html" class="nav__link">Направления</a>
+      <a href="schedule.html" class="nav__link is-active">Расписание</a>
+      <a href="reviews.html" class="nav__link">Отзывы</a>
+    </nav>
+
+    <a href="#" class="btn btn--small btn--red header__cta" data-open-form>Записаться</a>
+
+    <!-- Кнопка мобильного меню -->
+    <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ ШАПКА СТРАНИЦЫ ============ -->
+<section class="page-hero" id="hero">
+  <p class="eyebrow"><span class="eyebrow__dot"></span> Расписание</p>
+  <h1 class="page-hero__title">Выбери время<span class="text-red">.</span></h1>
+  <p class="page-hero__lead">
+    Нажми на карточку направления, чтобы открыть его расписание.
+  </p>
+
+  <a href="index.html" class="back-home">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path d="M19 12H6M11 5l-6 7 6 7" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span>На главную</span>
+  </a>
+</section>
+
+<!-- ============ НАПРАВЛЕНИЯ С РАСПИСАНИЕМ ============ -->
+<section class="schedule" id="schedule">
+  <div class="schedule__inner">
+    <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> Расписание тренировок</p>
+    <h2 class="section-title">Нажми на <span class="text-red">направление</span></h2>
+
+    <div class="schedule__grid" id="scheduleGrid">
+      <article class="schedule-card reveal" data-direction="functional" tabindex="0" role="button" aria-label="Функциональный тренинг — открыть расписание">
+        <span class="schedule-card__zone">Функционалка</span>
+        <h3 class="schedule-card__title">Функциональный тренинг</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="schedule-card reveal" data-direction="strength" tabindex="0" role="button" aria-label="Силовая подготовка — открыть расписание">
+        <span class="schedule-card__zone">Силовой зал</span>
+        <h3 class="schedule-card__title">Силовая подготовка</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="schedule-card reveal" data-direction="boxing" tabindex="0" role="button" aria-label="Бокс — открыть расписание">
+        <span class="schedule-card__zone">Зал бокса</span>
+        <h3 class="schedule-card__title">Бокс</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="schedule-card reveal" data-direction="kickboxing" tabindex="0" role="button" aria-label="Кикбоксинг — открыть расписание">
+        <span class="schedule-card__zone">Зал бокса</span>
+        <h3 class="schedule-card__title">Кикбоксинг</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="schedule-card reveal" data-direction="crossfit" tabindex="0" role="button" aria-label="Круговая тренировка — открыть расписание">
+        <span class="schedule-card__zone">Функционалка</span>
+        <h3 class="schedule-card__title">Круговая тренировка</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+
+      <article class="schedule-card reveal" data-direction="stretch" tabindex="0" role="button" aria-label="Растяжка и мобильность — открыть расписание">
+        <span class="schedule-card__zone">Восстановление</span>
+        <h3 class="schedule-card__title">Растяжка и мобильность</h3>
+        <div class="schedule-card__foot">
+          <span class="schedule-card__more">Открыть расписание</span>
+          <span class="schedule-card__arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contacts">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+        <span class="logo__text">PULSE</span>
+      </a>
+      <p class="footer__tagline">Спортивная студия для тех,<br />кто не умеет стоять на месте.</p>
+    </div>
+
+    <div class="footer__note">
+      <p class="footer__note-title">Как оставить заявку</p>
+      <p class="footer__note-text">
+        После отправки формы заявка попадает к нашему <strong>куратору</strong> —
+        живому человеку, а не роботу. Он свяжется с тобой, ответит на вопросы и
+        поможет выбрать первую тренировку. Никакого спама и автоматических звонков.
+      </p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__note-title">Связаться</p>
+      <a href="tel:+70000000000" class="footer__contact">+7 (000) 000-00-00</a>
+      <a href="mailto:hi@pulse.studio" class="footer__contact">hi@pulse.studio</a>
+      <p class="footer__addr">г. Город, ул. Энергии, 14</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Pulse Studio. Все права защищены.</span>
+    <span class="footer__made">Сделано с пульсом в груди <span class="text-red">♥</span></span>
+  </div>
+</footer>
+
+<!-- ============ МОДАЛКА РАСПИСАНИЯ ============ -->
+<div class="modal" id="scheduleModal" aria-hidden="true">
+  <div class="modal__overlay" data-modal-close></div>
+
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal__close" data-modal-close aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <!-- Название направления в левом верхнем углу -->
+    <div class="modal__head">
+      <span class="modal__zone" id="modalZone"></span>
+      <h2 class="modal__title" id="modalTitle"></h2>
+    </div>
+
+    <!-- Часы тренировки и длительность — по центру -->
+    <div class="modal__time">
+      <p class="modal__time-label">Время тренировки</p>
+      <p class="modal__time-value" id="modalTime"></p>
+      <p class="modal__duration" id="modalDuration"></p>
+    </div>
+
+    <!-- Квадратики с днями недели -->
+    <div class="modal__days" aria-label="Дни недели с тренировками">
+      <div class="modal__days-head" id="modalDaysHead"></div>
+      <div class="modal__days-cells" id="modalDaysCells"></div>
+    </div>
+
+    <p class="modal__legend">
+      <span class="modal__legend-dot" aria-hidden="true"></span>
+      Красный квадратик — в этот день есть тренировка
+    </p>
+
+    <a href="#" class="btn btn--red btn--lg modal__cta" data-open-form>
+      Записаться
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </a>
+  </div>
+</div>
+
+<!-- Кнопка возврата наверх -->
+<a href="#hero" class="to-top" id="toTop" aria-label="Вернуться наверх">
+  <span class="to-top__label">Наверх</span>
+  <span class="to-top__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 20V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </span>
+</a>
+
+<!-- Тост для ещё не готовых страниц -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  Скоро здесь будет больше. А пока — запишись на первую тренировку!
+</div>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+<script src="schedule.js"></script>
+</body>
+</html>

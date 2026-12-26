@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PULSE — спортивная студия для подростков</title>
+<meta name="description" content="Pulse — спортивная студия для подростков. Первая тренировка бесплатно. Функционал, сила, дисциплина и своя команда." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;600;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#hero" class="logo" aria-label="Pulse — на главную">
+      <span class="logo__mark" aria-hidden="true"></span>
+      <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+      <span class="logo__text">PULSE</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="about.html" class="nav__link">О студии</a>
+      <a href="directions.html" class="nav__link">Направления</a>
+      <a href="schedule.html" class="nav__link">Расписание</a>
+      <a href="reviews.html" class="nav__link">Отзывы</a>
+    </nav>
+
+    <a href="#" class="btn btn--small btn--red header__cta" data-open-form>Записаться</a>
+
+    <!-- Кнопка мобильного меню -->
+    <button type="button" class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+      <span class="burger__line"></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__noise" aria-hidden="true"></div>
+
+  <!-- Фоновое изображение заднего плана -->
+  <div class="hero__bg" aria-hidden="true"></div>
+
+  <div class="hero__content">
+    <p class="eyebrow hero__eyebrow">
+      <span class="eyebrow__dot"></span>
+      Спортивная студия · 14–18 лет
+    </p>
+
+    <h1 class="hero__title">
+      PULSE<span class="hero__title-accent">.</span>
+    </h1>
+
+    <p class="hero__lead">
+      Здесь не учат стоять по стойке. Здесь учат держать удар,<br class="br-desktop" />
+      находить свою команду и качать силу — в зале и в голове.
+    </p>
+
+    <div class="hero__actions">
+      <!-- В будущем ведёт на страницу регистрации -->
+      <a href="#" class="btn btn--red btn--lg" data-open-form>
+        Записаться
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <a href="#about" class="hero__more">
+        узнать больше <span class="hero__more-line"></span>
+      </a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-hint" aria-label="Прокрутить вниз">
+    <span class="scroll-hint__info">i</span>
+    <span class="scroll-hint__arrow">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 4v15M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </span>
+  </a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Сила</span><span class="marquee__star">✦</span>
+    <span>Выносливость</span><span class="marquee__star">✦</span>
+    <span>Дисциплина</span><span class="marquee__star">✦</span>
+    <span>Свои люди</span><span class="marquee__star">✦</span>
+    <span>Сила</span><span class="marquee__star">✦</span>
+    <span>Выносливость</span><span class="marquee__star">✦</span>
+    <span>Дисциплина</span><span class="marquee__star">✦</span>
+    <span>Свои люди</span><span class="marquee__star">✦</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="about__inner">
+    <div class="about__head reveal">
+      <p class="eyebrow eyebrow--dark"><span class="eyebrow__dot"></span> О студии</p>
+      <h2 class="section-title">
+        Ты не «пришёл позаниматься».<br />
+        Ты <span class="text-red">включился</span> в режим.
+      </h2>
+    </div>
+
+    <div class="about__grid">
+      <div class="about__text reveal">
+        <p class="about__lead">
+          Pulse — это не скучный спортзал с зеркалами и тишиной. Это место, где
+          подростки 14–18 лет находят своё тело, свой ритм и своих людей.
+        </p>
+        <p>
+          У нас тренируются не «для галочки». Тут качают силу, скорость и
+          характер — под присмотром тренеров, которые говорят с тобой на одном
+          языке. Без осуждения, без «ты слишком молод», без взрослой тоски.
+        </p>
+        <p>
+          Ты приходишь обычным человеком, а уходишь тем, кто знает, чего хочет.
+          Первая тренировка — бесплатная и без обязательств. Просто приходи и
+          почувствуй пульс.
+        </p>
+      </div>
+
+      <ul class="about__stats reveal">
+        <li class="stat">
+          <span class="stat__num">14–18</span>
+          <span class="stat__label">возраст, с которым мы говорим на одном языке</span>
+        </li>
+        <li class="stat">
+          <span class="stat__num">0 ₽</span>
+          <span class="stat__label">первая тренировка — за наш счёт</span>
+        </li>
+        <li class="stat">
+          <span class="stat__num">6</span>
+          <span class="stat__label">направлений: от функционалки до бокса</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="about__cta reveal">
+      <p class="about__cta-text">
+        Хватит смотреть со стороны. Почувствуй свой <strong>пульс</strong>.
+      </p>
+      <a href="#" class="btn btn--dark btn--lg" data-open-form>
+        Записаться
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M5 12h13M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contacts">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="#hero" class="logo logo--footer">
+        <span class="logo__mark" aria-hidden="true"></span>
+        <img class="logo__img" src="logo-Photoroom.png" alt="Логотип Pulse" width="2048" height="2048" />
+        <span class="logo__text">PULSE</span>
+      </a>
+      <p class="footer__tagline">Спортивная студия для тех,<br />кто не умеет стоять на месте.</p>
+    </div>
+
+    <div class="footer__note">
+      <p class="footer__note-title">Как оставить заявку</p>
+      <p class="footer__note-text">
+        После отправки формы заявка попадает к нашему <strong>куратору</strong> —
+        живому человеку, а не роботу. Он свяжется с тобой, ответит на вопросы и
+        поможет выбрать первую тренировку. Никакого спама и автоматических звонков.
+      </p>
+    </div>
+
+    <div class="footer__contacts">
+      <p class="footer__note-title">Связаться</p>
+      <a href="tel:+70000000000" class="footer__contact">+7 (000) 000-00-00</a>
+      <a href="mailto:hi@pulse.studio" class="footer__contact">hi@pulse.studio</a>
+      <p class="footer__addr">г. Город, ул. Энергии, 14</p>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2026 Pulse Studio. Все права защищены.</span>
+    <span class="footer__made">Сделано с пульсом в груди <span class="text-red">♥</span></span>
+  </div>
+</footer>
+
+<!-- Кнопка возврата наверх -->
+<a href="#hero" class="to-top" id="toTop" aria-label="Вернуться наверх">
+  <span class="to-top__label">Наверх</span>
+  <span class="to-top__icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4">
+      <path d="M12 20V5M6 11l6-6 6 6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </span>
+</a>
+
+<!-- Тост для ещё не готовых страниц -->
+<div class="toast" id="toast" role="status" aria-live="polite">
+  Скоро здесь будет больше. А пока — запишись на первую тренировку!
+</div>
+
+<script src="script.js"></script>
+<script src="sound.js"></script>
+</body>
+</html>
